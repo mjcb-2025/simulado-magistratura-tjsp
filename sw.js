@@ -1,6 +1,6 @@
 // Guarda o simulado no aparelho para funcionar sem internet.
 // Com internet, busca a versão nova e atualiza a cópia guardada.
-var CACHE = 'simulado-magis-tjsp-1';
+var CACHE = 'simulado-magis-tjsp-2';
 var ARQUIVOS = ['./', 'index.html', 'estilo.css', 'app.js', 'dados.js', 'manifest.webmanifest', 'icone-180.png', 'icone-512.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ARQUIVOS); }).then(function () { return self.skipWaiting(); }));
